@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="cvvv.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="ind.css">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body> 
+  <section class="navs" id="he1"> 
+        <nav id="navbar-example"> 
+            <h2 id="hhe">HESTIN SHIJU</h2>
+            <a class="nav-link active" href="#cl1" id="he2">Home</a>
+            <a class="nav-link " href="#cl2" id="he4">About</a>
+            <a class="nav-link " href="#cl3" id="he3">Skills</a>
+            <a class="nav-link " href="#cl4" id="he5">ContactMe</a>
+             <a class="nav-link" href="#cl5" id="he6">Resume</a>
+        </nav>
+        </section>
+        <section id="cl1" class="one">
+
+           <h1 id="c1h1" class="dtext">HESTIN'S PORTFOLIO</h1>
+           <!-- <h1 id="c1h2"></h1> -->
+       
+           <video autoplay muted loop playsinline class="bg-video">
+    <source src="vv.mp4" type="video/mp4">
+           </video>
+  </video>
+          
+        </section>
+        <section id="cl2" class="two">
+    <div id="inl">
+        <div>
+              <img src="bigg.jpg" alt="not" id="imgg" height="425" width="250">
+               
+        </div>
+         <div>
+          <h1 id="c2h1">ABOUT ME</h1>
+          <P id="pp">My name is Hestin Shiju, and I am a hardworking and dedicated individual with a Diploma in Computer Engineering, passed out in 2025. I am passionate about continuous learning and always give my best in every task I take on. One of my key strengths is my strong work ethic—I am highly committed and focused when it comes to achieving my goals. I enjoy challenges and believe that persistence and dedication lead to success. In my free time, I enjoy playing football and reading books, both of which help me stay physically active and mentally sharp. My ambition is to become a well-experienced Full Stack Developer, and I am actively working towards building strong skills in web development technologies to achieve this goal.</P>
+<!--          
+           <a href="ress.jpg"  id="ree">DownloadResume</a> -->
+        </div>
+        
+    </div>
+        </section>
+        <section class="three" id="cl3">
+          <div>
+          <div id="allsk">
+           <h1 id="skill">SKILLS</h1>
+    <div class="skilly">
+        <div class="skone">
+       
+        <h3 style="color: blue;">FRONTEND</h3>
+        <ol >
+        <li><i class="bi bi-filetype-html" id="cs"></i>HTML</li>
+        <li><i class="bi bi-filetype-css" id="cs"></i>css</li>
+        </ol>
+      </div>
+       <div class="sktwo">
+       
+        <h3 style="color: blue;">BACKEND</h3>
+        <ol >
+        <li><i class="fas fa-leaf" id="leff"></i><span id="ht">MongoDB</span></li>
+        <li><i class="bi bi-hdd-network"  id="htt"></i><span id="htsu">DBMS</span></li>
+        </ol>
+      </div>
+       <div class="skthree">
+       
+        <h3 style="color: blue;text-transform: uppercase;">Programming Languages</h3>
+        <ol >
+        <li><i class="fas fa-code" id="cs"></i>Javascipt</li>
+        <li><i class="fas fa-terminal" id="cs"></i>C Programming</li>
+        </ol>
+      </div>
+    </div>
+    </div>
+    </div>
+        </section>
+
+        <section class="four" id="cl4">
+          <h2 id="contt">Contact</h2>
+         <div class="con">
+        <h3 id="lts"><span></span>Lets talk</h3>
+        <div id="data">
+        <h6><i class="fas fa-phone" id="ht"></i><span id="suiu">8137027670</span></h6>
+        <h6><i class="fas fa-map-marker-alt" id="ht"></i> <span id="suiu">CHALAKUDY</span></h6>
+        <h6><span><i class="fas fa-envelope" id="mai"></i>  </span>hestinshiju@gmail.com</h6>
+     </div>
+     <div id="fom">
+      <form action="">
+        <div id="inpp">
+          <input type="text" placeholder="enter your name">
+          <input type="number" placeholder="enter your number">
+        </div>
+        <div id="">
+          <textarea name="txt" id="txt" placeholder="enter your message"></textarea>
+        </div>
+        <input type="submit" value="send me" id="snd">
+      </form>
+     </div>
+    </div>
+        </section>
+        <section class="five" id="cl5" >
+    <div class="section">
+      <a href="ress.jpg"  id="ree" download="ress.jpg">DownloadRes</a>
+      <a href="ress.jpg"  id="re" target="_blank">ViewResume</a>
+
+
+    </div>
+    </section>
+    <footer class="six">
+      <div>
+      <h3>portfolio creation hestin</h3>
+      <div class="fo">
+      <h5><a href="#cl4" id="linsu">ContactMe</a></h5>
+      <h5><a href="#cl2" id="linsu">AboutUs</a></h5>
+      <h5><a href="#cl5" id="linsu">Resume</a></h5>
+      </div>
+      </div>
+      
+<div >
+      <h3 id="foott">Copyright 2024-2025 Hestin.All rights reserved</h3>
+</div>
+
+    </footer>
+    </body>
+  <script>
+    function toggleNav() {
+  document.querySelector(".navs nav").classList.toggle("show");
+}
+     function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+  const sections = document.querySelectorAll("section[id^='cl']");
+  const navLinks = document.querySelectorAll("nav a.nav-link");
+
+  window.addEventListener("scroll", () => {
+    let currentSectionId = "";
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 70; // offset for fixed navbar
+      if (window.scrollY >= sectionTop) {
+        currentSectionId = section.id;
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href") === "#" + currentSectionId) {
+        link.classList.add("active");
+      }
+    });
+  });
+</script>
+
+</html>

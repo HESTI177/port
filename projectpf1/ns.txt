@@ -1,0 +1,15 @@
+1. position: absolute;
+            top: 60px;
+
+
+ 2.position: absolute;
+           top:500px;
+ 
+ 3.position: absolute;
+           top:1000px;
+
+
+4.position: absolute;
+           top:1500px;
+
+
